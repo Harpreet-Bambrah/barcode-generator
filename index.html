@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barcode Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2fa;color:#14243d;font:16px/1.5 system-ui}main{max-width:860px;margin:3rem auto;padding:0 1rem}header,section{padding:clamp(1rem,5vw,2.5rem);border-radius:1rem}header{background:#172e54;color:white;margin-bottom:1rem}h1,p{margin:0 0 .55rem}section{background:white}label{display:block;font-weight:650;margin-top:.6rem}input,select,button{font:inherit;padding:.55rem;border:1px solid #6f829c;border-radius:.45rem}input{width:100%}.preview{overflow:auto;border:1px solid #d0d9e7;margin:1rem 0;padding:.5rem}button{background:#204d91;color:white;cursor:pointer}button:disabled{opacity:.55}
+</style>
+<main>
+<header><h1>Barcode Studio</h1><p>Create Code 39 labels for stock and equipment.</p></header>
+<section aria-label="Barcode settings">
+<label for="label">Label text</label><input id="label" value="INV-2048" maxlength="32" spellcheck="false" aria-describedby="hint">
+<p id="hint">Use 1–32 letters, digits, spaces, or these symbols: - . $ / + %</p>
+<label for="height">Bar height</label><select id="height"><option>72</option><option selected>108</option><option>144</option></select>
+<p id="status" role="status"></p>
+<div class="preview" tabindex="0" role="region" aria-label="Barcode preview"><canvas id="barcode" role="img"></canvas></div>
+<button id="save" type="button">Download PNG</button>
+</section>
+</main>
+<script src="app.js"></script>
+</html>
